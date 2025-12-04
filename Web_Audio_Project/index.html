@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Web Audio API</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+    <h1> Web Audio API</h1>
+    <div class="controls">
+        <button id="playSound">Play audio</button>
+        <button id="stopSound" disabled>Stop audio</button>
+        <input type="checkbox" id="loopSound">Loop
+    </div>
+ <div>
+    <input type="file" id="fileInput" accept="audio/*">
+<select id="trackSelect">
+  <option value="">Select Audio</option>
+</select>
+  </div>
+<div class="mix">
+  <div class="controls">
+
+    <label>Dry Wet</label>
+    <input id = "Slider" type = "range" value="100" step="1" min="0" max="100">
+    <label>Choose Impulse</label>
+    <select id="impulse" size="1" onchange="createReverb(this.value);">
+      <option value="factory.hall.wav">Factory Hall</option>
+      <option value="pa.horn.in.hall.wav">PA horn in hall</option>
+      <option value="blaupunkt.tube.radio.wav">Blaupunkt tube radio</option>
+      <option value="church.schellingwoude.wav">Church Schellingwoude</option>
+      <option value="coalhod.wav">Coalhod</option>
+      <option value="vacuum.cleaner.tube.wav">Vacuum cleaner tube</option>
+      <option value="70.philips.box.stereo.wav">70 Philips Box</option>
+      <option value="washing.machine.wav">Washing machine</option>
+      <option value="tin.can.wav">Tin Can</option>
+    </select>
+  </div>
+
+
+  
+  <div class="Filters">
+
+    
+    <label>Choose Filter</label>
+    <select id="Filter" size="1">
+      <option value="lowpass">Lowpass</option>
+      <option value="highpass">Highpass</option>
+      <option value="bandpass">bandpass</option>
+      <option value="lowshelf">Lowshelf</option>
+      <option value="highshelf">Highshelf</option>
+      <option value="peaking">Peaking</option>
+      <option value="notch">Notch</option>
+      <option value="allpass">Allpass</option>
+    </select>
+
+    <div class = "freqSlide">
+    <label>
+      Current Frequency:
+      <input type="range" id="freqSlider" min="20" max="5000" value="1000">
+      <span id="freqDisplay"> 1000 Hz</span>
+    </label>
+  </div>
+  
+</div>
+</div>
+<div>
+  <button id="addButton">Add compressor</button>
+    <button id="removeButton">Remove compressor</button>
+</div>
+<div class = "Gain">
+    <label>Control volume</label>
+    <input type="range" id="gainSlider" min="0" max="100" value="100">
+  </div>
+
+<div>
+   <canvas id="visual" width="800" height="200"></canvas>  
+</div>
+
+<div>
+ <button id="downloadAudio" disabled>Download Audio</button>
+</div>
+  
+
+  
+    
+    
+
+</body>
+<script type = "module" src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,150 @@
+/*This has been completely AI generated*/
+/* Basic reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Body with ambient background gradient */
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    background: linear-gradient(135deg, #3a1c71, #d76d77, #ffaf7b);
+    background-size: 600% 600%;
+    animation: gradientShift 20s ease infinite;
+    color: #fff;
+    padding: 20px;
+    transition: background 1s ease;
+}
+
+/* Gradient animation */
+@keyframes gradientShift {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+/* Heading */
+h1 {
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+}
+
+/* Controls container */
+.controls, .mix, .Filters, .Gain {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 15px 20px;
+    margin: 10px 0;
+    width: 90%;
+    max-width: 800px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    backdrop-filter: blur(10px);
+}
+
+/* Buttons */
+button {
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 8px;
+    background-color: rgba(255,255,255,0.2);
+    color: #fff;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+button:hover:not(:disabled) {
+    background-color: rgba(255,255,255,0.4);
+    transform: scale(1.05);
+}
+
+/* Disabled buttons */
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Sliders */
+input[type=range] {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 150px;
+    height: 6px;
+    background: rgba(255,255,255,0.3);
+    border-radius: 5px;
+    outline: none;
+    margin: 0 10px;
+}
+
+input[type=range]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: #fff;
+    cursor: pointer;
+    box-shadow: 0 0 5px rgba(0,0,0,0.5);
+}
+
+input[type=range]::-moz-range-thumb {
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: #fff;
+    cursor: pointer;
+    box-shadow: 0 0 5px rgba(0,0,0,0.5);
+}
+
+/* Select dropdowns */
+select {
+    padding: 5px 10px;
+    border-radius: 8px;
+    border: none;
+    background: rgba(255,255,255,0.2);
+    color: #000000;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+select:hover {
+    background: rgba(255,255,255,0.4);
+}
+
+/* Canvas for visualizer */
+#visual {
+    margin-top: 20px;
+    border-radius: 12px;
+    background: rgba(0,0,0,0.2);
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+/* File input */
+input[type=file] {
+    margin: 10px;
+    padding: 5px;
+    border-radius: 8px;
+    border: none;
+}
+
+/* Ambient mood change example (can be toggled via JS) */
+.mood-calm {
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+}
+
+.mood-energy {
+    background: linear-gradient(135deg, #f12711, #f5af19);
+}
+
+.mood-chill {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
